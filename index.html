@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raízes Brasileiras | Povos Indígenas e Costumes</title>
+    <meta name="description"
+        content="Explore a rica diversidade cultural, as tradições e os costumes dos povos indígenas formadores da sociedade brasileira.">
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="logo">
+            <img src="images/logo-catole.png" alt="Logo IFPB Catolé do Rocha" class="ifpb-logo">
+            Raízes<span>Brasileiras</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Início</a></li>
+            <li><a href="#sociedade">A Sociedade</a></li>
+            <li><a href="#costumes">Costumes</a></li>
+            <li><a href="#arte">Arte & Saberes</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-bg-pattern"></div>
+        <div class="hero-content">
+            <p class="subtitle">Nossa Ancestralidade</p>
+            <h1>A Alma da Terra</h1>
+            <p>Mergulhe na profundidade dos costumes, arte e sabedoria ancestral dos mais de 300 povos indígenas que
+                enriquecem o Brasil.</p>
+            <a href="#sociedade" class="cta-btn">Descubra a História</a>
+        </div>
+        <div class="scroll-indicator">↓</div>
+    </header>
+
+    <!-- Grafismo Indígena Separador 1 -->
+    <div class="grafismo-separator fade-in" style="background-color: var(--color-bg-light); padding-top: 15px;">
+        <svg width="100%" height="45">
+            <defs>
+                <pattern id="graf-1" width="80" height="45" patternUnits="userSpaceOnUse">
+                    <path d="M0,22.5 L20,0 L60,0 L80,22.5 L60,45 L20,45 Z" fill="none" stroke="var(--color-urucum)"
+                        stroke-width="3" />
+                    <path d="M20,22.5 L40,10 L60,22.5 L40,35 Z" fill="var(--color-sun)" />
+                </pattern>
+            </defs>
+            <rect width="100%" height="45" fill="url(#graf-1)" />
+        </svg>
+    </div>
+
+    <main>
+        <!-- Seção 1: Sociedade -->
+        <section id="sociedade" class="section historia-section">
+            <div class="container fade-in">
+                <div class="text-content">
+                    <h2 class="section-title">Mais de 300 Povos, Inúmeras Vozes</h2>
+                    <p>Ao falar em "sociedade brasileira", a presença indígena é frequentemente vista no passado.
+                        Contudo, hoje os povos originários estão no centro de discussões vitais sobre o futuro do país e
+                        da humanidade. São mais de <strong>1 milhão</strong> de indígenas autodeclarados, falando mais
+                        de 270 línguas em todo o país.</p>
+                    <p>Eles não são apenas figuras históricas, mas cidadãos contemporâneos — médicos, advogados,
+                        artistas, caciques e defensores fundamentais da biodiversidade e dos biomas brasileiros.</p>
+                </div>
+                <div class="image-content glass-card hover-effect container-rupestre"
+                    style="padding:0; overflow:hidden; display:flex; flex-direction:column;">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Toca_do_Boqueir%C3%A3o_da_Pedra_Furada_1.jpg/800px-Toca_do_Boqueir%C3%A3o_da_Pedra_Furada_1.jpg"
+                        alt="Pinturas Rupestres na Serra da Capivara"
+                        style="width:100%; height:380px; object-fit:cover; border-bottom: 4px solid var(--color-urucum);">
+                    <div
+                        style="padding: 1.5rem; text-align: center; color: var(--text-light); font-family: var(--font-body); background-color: var(--color-jenipapo); width: 100%;">
+                        <strong style="color:var(--color-sun); font-size:1.1rem; letter-spacing:1px;">Parque Nacional da
+                            Serra da Capivara</strong><br>
+                        Pinturas rupestres originais datadas de até 25.000 anos.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Grafismo Indígena Separador 2 -->
+        <div class="grafismo-separator fade-in" style="background-color: var(--color-forest); margin-top: -2px;">
+            <svg width="100%" height="40">
+                <defs>
+                    <pattern id="graf-2" width="40" height="40" patternUnits="userSpaceOnUse">
+                        <path d="M0,0 L20,20 L0,40" fill="none" stroke="var(--color-sun)" stroke-width="3"
+                            stroke-opacity="0.3" />
+                        <path d="M20,0 L40,20 L20,40" fill="none" stroke="var(--color-clay)" stroke-width="3"
+                            stroke-opacity="0.3" />
+                    </pattern>
+                </defs>
+                <rect width="100%" height="40" fill="url(#graf-2)" />
+            </svg>
+        </div>
+
+        <!-- Seção 2: Costumes -->
+        <section id="costumes" class="section costumes-section dark-section"
+            style="position:relative; overflow:hidden;">
+            <!-- Símbolo Indígena Marca d'água -->
+            <svg viewBox="0 0 100 100"
+                style="position:absolute; right:-10%; top:5%; width:60%; opacity:0.04; transform:rotate(15deg); pointer-events:none;">
+                <rect x="25" y="25" width="50" height="50" fill="none" stroke="white" stroke-width="5"
+                    transform="rotate(45 50 50)" />
+                <rect x="35" y="35" width="30" height="30" fill="none" stroke="white" stroke-width="5"
+                    transform="rotate(45 50 50)" />
+                <circle cx="50" cy="50" r="5" fill="white" />
+                <path d="M50,0 L50,20 M50,80 L50,100 M0,50 L20,50 M80,50 L100,50" stroke="white" stroke-width="5" />
+            </svg>
+
+            <div class="container container-column fade-in" style="position:relative; z-index:2;">
+                <div class="section-header">
+                    <h2 class="section-title">Costumes & Tradições</h2>
+                    <p>A cultura indígena é vasta, mas algumas diretrizes atravessam os diferentes povos: a profunda
+                        conexão com a terra verde e o espírito da comunidade.</p>
+                </div>
+
+                <div class="cards-grid">
+                    <div class="card glass-card hover-effect">
+                        <div class="card-icon">🌱</div>
+                        <h3>Terra: A Mãe de Todos</h3>
+                        <p>Para os povos indígenas, a terra (Tekohá) não é uma mercadoria, mas uma extensão do próprio
+                            corpo. A roça, a extração cuidadosa e a agricultura circular respeitam ferozmente os ciclos
+                            ecológicos.</p>
+                    </div>
+                    <div class="card glass-card hover-effect">
+                        <div class="card-icon">⛺</div>
+                        <h3>Coletividade Sólida</h3>
+                        <p>O conceito de individualismo perde força. Em muitas aldeias (como nas grandes ocas do Xingu),
+                            o espaço de vida e de decisões é compartilhado. Anciãos e pajés são pilares vivos de
+                            conhecimento.</p>
+                    </div>
+                    <div class="card glass-card hover-effect">
+                        <div class="card-icon">⚡</div>
+                        <h3>Espiritualidade Viva</h3>
+                        <p>Tudo no universo possui força e espírito. A espiritualidade permeia atividades diárias —
+                            pescar, curar doenças com ervas da floresta e plantar baseiam-se numa relação recíproca com
+                            a natureza.</p>
+                    </div>
+                    <div class="card glass-card hover-effect">
+                        <div class="card-icon">🔥</div>
+                        <h3>Ritos de Passagem</h3>
+                        <p>Celebrações marcam passagens da vida, como as festas pubertárias (Festa da Moça Nova), o
+                            Kuarup (ritual fúnebre e homenagem aos líderes mortos) e celebrações das chuvas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 3: Arte e expressividade visual -->
+        <section id="arte" class="section arte-section">
+            <div class="container fade-in">
+                <div class="image-grid">
+                    <div class="art-box art-1">
+                        <span>Cerâmica<br>Marajoara</span>
+                    </div>
+                    <div class="art-box art-2">
+                        <span>Grafismo<br>Corporal</span>
+                    </div>
+                    <div class="art-box art-3">
+                        <span>Trançado &<br>Cestaria</span>
+                    </div>
+                    <div class="art-box art-4">
+                        <span>Arte<br>Plumária</span>
+                    </div>
+                </div>
+                <div class="text-content">
+                    <h2 class="section-title">A Arte como Identidade Escrita</h2>
+                    <p>O que nós chamamos de "arte" é, para a maioria dos indígenas, uma linguagem, um objeto funcional,
+                        a manifestação de um mito e a identidade social de um indivíduo e de sua etnia.</p>
+                    <ul class="styled-list">
+                        <li><strong>Pintura Corporal:</strong> Cada etnia (como Kayapó, Kadiwéu) possui padrões únicos.
+                            Utilizam sementes de urucum (vermelho vivo) e suco de jenipapo (que oxida num profundo preto
+                            azulado).</li>
+                        <li><strong>Arte Plumária:</strong> Com maestria ímpar, os indígenas compõem cocares majestosos
+                            associados não só à beleza, mas à energia do cacique e das aves das florestas.</li>
+                        <li><strong>Grafismos:</strong> Desenhos geométricos rigorosos que podem representar a pele de
+                            uma cobra, o casco do jabuti, espinha de peixe, refletindo a fauna nativa local.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Grafismo Indígena Separador Footer -->
+    <div class="grafismo-separator">
+        <svg width="100%" height="30" style="background-color: var(--color-bg-light); display:block;">
+            <defs>
+                <pattern id="graf-3" width="80" height="30" patternUnits="userSpaceOnUse">
+                    <path d="M0,0 L40,30 L80,0 L40,15 Z" fill="var(--color-jenipapo)" />
+                </pattern>
+            </defs>
+            <rect width="100%" height="30" fill="url(#graf-3)" />
+        </svg>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo">
+                <img src="images/logo-catole.png" alt="Logo IFPB Catolé do Rocha" class="ifpb-logo">
+                Raízes<span>Brasileiras</span>
+            </div>
+            <p>Conhecer, valorizar e proteger os povos originários é o primeiro passo para honrarmos e entendermos quem
+                somos como sociedade.</p>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Desenvolvido com código artesanal e HTML semântico.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

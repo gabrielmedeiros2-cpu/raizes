@@ -1,0 +1,610 @@
+/* =========================================================================
+   Raízes Brasileiras - Tema e Estilos Principais
+   Foco em design "Premium", Glassmorphism, tons minerais e terrosos.
+========================================================================= */
+
+:root {
+    /* Paleta Premium Naturals */
+    --color-urucum: #D9381E;      /* Vermelho Urucum */
+    --color-jenipapo: #0F1A20;    /* Preto levemente azulado */
+    --color-forest: #1A3C34;      /* Verde Amazônico Profundo */
+    --color-clay: #C2765A;        /* Terracota / Barro */
+    --color-sun: #F2A65A;         /* Amarelo Ouro Vivo */
+    --color-bg-light: #FAF7F2;    /* Fundo Off-White Natural */
+    
+    /* Variáveis Base */
+    --text-dark: #2F2F2F;
+    --text-light: #F4EFE6;
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --glass-bg-light: rgba(255, 255, 255, 0.4);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Outfit', sans-serif;
+    --transition-smooth: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* Base Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--color-bg-light);
+    color: var(--text-dark);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+/* Typography Typography */
+h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    font-weight: 600;
+}
+
+.section-title {
+    font-size: 2.8rem;
+    margin-bottom: 1.5rem;
+    color: var(--color-forest);
+    position: relative;
+    display: inline-block;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 60px;
+    height: 3px;
+    background-color: var(--color-urucum);
+}
+
+.dark-section .section-title {
+    color: var(--color-sun);
+}
+.dark-section .section-title::after {
+    background-color: var(--color-sun);
+}
+
+p {
+    font-size: 1.15rem;
+    margin-bottom: 1.5rem;
+    color: #4A4A4A;
+}
+
+.dark-section p {
+    color: #DFDFDF;
+}
+
+/* Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1.5rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    transition: var(--transition-smooth);
+}
+
+.navbar.scrolled {
+    background: rgba(15, 26, 32, 0.95);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    padding: 1rem 5%;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--text-light);
+    letter-spacing: 1px;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.5);
+}
+
+.ifpb-logo {
+    height: 75px; /* Aumentado para acomodar o formato vertical da logo de Catolé do Rocha */
+    object-fit: contain;
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 6px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: var(--transition-smooth);
+}
+
+.scrolled .ifpb-logo {
+    height: 55px;
+    padding: 4px;
+}
+
+.scrolled .logo {
+    text-shadow: none;
+}
+
+.logo span {
+    color: var(--color-urucum);
+    font-style: italic;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2.5rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-light);
+    font-weight: 400;
+    font-size: 1.1rem;
+    transition: var(--transition-smooth);
+    position: relative;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+.scrolled .nav-links a {
+    text-shadow: none;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--color-sun);
+    transition: var(--transition-smooth);
+}
+
+.nav-links a:hover::after, .nav-links a.active::after {
+    width: 100%;
+}
+
+.nav-links a:hover {
+    color: var(--color-sun);
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    background-color: var(--color-jenipapo);
+    color: var(--text-light);
+    overflow: hidden;
+}
+
+/* CSS Art para o Background do Hero */
+.hero-bg-pattern {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    /* Criando Grafismos Indígenas de forma abstrata com CSS Gradients */
+    background: 
+        radial-gradient(circle at top right, rgba(217, 56, 30, 0.15), transparent 40%),
+        radial-gradient(circle at bottom left, rgba(242, 166, 90, 0.15), transparent 40%),
+        repeating-linear-gradient(45deg, rgba(26, 60, 52, 0.05) 0, rgba(26, 60, 52, 0.05) 10px, transparent 10px, transparent 20px),
+        linear-gradient(135deg, var(--color-jenipapo) 0%, #15262B 100%);
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    padding: 0 2rem;
+    animation: slideUpFade 1.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.hero .subtitle {
+    display: inline-block;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-weight: 600;
+    color: var(--color-sun);
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+    padding: 5px 15px;
+    border: 1px solid rgba(242, 166, 90, 0.5);
+    border-radius: 30px;
+}
+
+.hero h1 {
+    font-size: 5.5rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.1;
+    letter-spacing: -1px;
+}
+
+.hero p {
+    font-size: 1.4rem;
+    color: rgba(255,255,255,0.85);
+    margin-bottom: 3rem;
+    font-family: var(--font-body);
+    font-weight: 300;
+}
+
+.cta-btn {
+    display: inline-block;
+    padding: 1.2rem 3rem;
+    background-color: var(--color-urucum);
+    color: var(--text-light);
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 50px;
+    transition: var(--transition-smooth);
+    border: 2px solid transparent;
+    font-size: 1.1rem;
+    box-shadow: 0 10px 30px rgba(217, 56, 30, 0.3);
+}
+
+.cta-btn:hover {
+    background-color: transparent;
+    border-color: var(--color-urucum);
+    color: var(--color-urucum);
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(217, 56, 30, 0.4);
+}
+
+.scroll-indicator {
+    position: absolute;
+    bottom: 30px;
+    z-index: 2;
+    font-size: 2rem;
+    color: rgba(255,255,255,0.5);
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+    40% { transform: translateY(-20px); }
+    60% { transform: translateY(-10px); }
+}
+
+/* Configurações Gerais das Seções */
+.section {
+    padding: 8rem 5%;
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 5rem;
+}
+
+.container-column {
+    flex-direction: column;
+}
+
+.section-header {
+    text-align: center;
+    max-width: 750px;
+    margin-bottom: 5rem;
+}
+
+.dark-section {
+    background-color: var(--color-forest);
+    color: var(--text-light);
+    position: relative;
+}
+
+/* Efeito Glassmorphism Avançado */
+.glass-card {
+    background: var(--glass-bg-light);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    border-radius: 20px;
+    padding: 3rem;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+}
+
+.dark-section .glass-card {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+.hover-effect {
+    transition: var(--transition-smooth);
+}
+
+.hover-effect:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 30px 60px rgba(0,0,0,0.1);
+}
+.dark-section .hover-effect:hover {
+    box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+    border-color: rgba(242, 166, 90, 0.3); /* Destaque no border on hover */
+}
+
+/* Seção: Sociedade */
+.historia-section .text-content {
+    flex: 1.2;
+}
+
+.historia-section .image-content {
+    flex: 0.8;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--color-clay) 0%, var(--color-urucum) 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Arte CSS Abstrata (Simulando uma releitura de design gráfico) */
+.abstract-art-grafismo {
+    width: 250px;
+    height: 250px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.grafismo-line {
+    width: 100%;
+    height: 40px;
+    background-color: var(--color-jenipapo);
+    position: relative;
+    transition: all 0.5s ease;
+}
+
+.grafismo-line::before, .grafismo-line::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-style: solid;
+}
+
+.grafismo-line::before {
+    left: -40px; top: 0;
+    border-width: 20px 40px 20px 0;
+    border-color: transparent var(--color-jenipapo) transparent transparent;
+}
+.grafismo-line::after {
+    right: -40px; top: 0;
+    border-width: 20px 0 20px 40px;
+    border-color: transparent transparent transparent var(--color-jenipapo);
+}
+.image-content:hover .grafismo-line:nth-child(even) { transform: translateX(20px); }
+.image-content:hover .grafismo-line:nth-child(odd) { transform: translateX(-20px); }
+
+/* Seção: Costumes (Cards de Informação) */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2.5rem;
+    width: 100%;
+}
+
+.card .card-icon {
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+    line-height: 1;
+}
+
+.card h3 {
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+    color: var(--color-sun);
+    font-family: var(--font-heading);
+}
+
+.card p {
+    font-size: 1.05rem;
+    margin-bottom: 0;
+    line-height: 1.6;
+}
+
+/* Seção: Arte */
+.arte-section .container {
+    flex-direction: row-reverse;
+}
+
+.arte-section .text-content {
+    flex: 1;
+}
+
+.styled-list {
+    list-style: none;
+    margin-top: 2rem;
+}
+
+.styled-list li {
+    margin-bottom: 1.5rem;
+    font-size: 1.15rem;
+    color: #4A4A4A;
+    position: relative;
+    padding-left: 2rem;
+    background: var(--glass-bg-light);
+    padding: 1.5rem 1.5rem 1.5rem 3.5rem;
+    border-radius: 12px;
+    border: 1px solid rgba(0,0,0,0.03);
+}
+
+.styled-list li::before {
+    content: '⯁'; /* Diamond shape, lembrando grafismos */
+    position: absolute;
+    left: 1.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--color-urucum);
+    font-size: 1.2rem;
+}
+
+.image-grid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 1.5rem;
+}
+
+.art-box {
+    height: 220px;
+    border-radius: 20px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 1.5rem;
+    text-align: center;
+    color: var(--text-light);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+    position: relative;
+    overflow: hidden;
+    transition: var(--transition-smooth);
+    box-shadow: inset 0 -60px 40px -20px rgba(0,0,0,0.7); /* Efeito de sombra interna sombria/premium */
+}
+
+.art-box span {
+    position: relative;
+    z-index: 2;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.8);
+}
+
+.art-box:hover {
+    transform: scale(1.03);
+    z-index: 2;
+    box-shadow: inset 0 -100px 40px -20px rgba(0,0,0,0.8), 0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* Criando texturas em CSS Puro - Demonstração Sênior ;) */
+.art-1 { /* Cerâmica Marajoara */
+    background-color: var(--color-clay);
+    background-image: 
+        repeating-linear-gradient(45deg, transparent, transparent 15px, rgba(0,0,0,0.1) 15px, rgba(0,0,0,0.1) 30px),
+        radial-gradient(circle at center, transparent 30%, rgba(0,0,0,0.2) 80%);
+}
+
+.art-2 { /* Pintura Jenipapo/Urucum */
+    background-color: var(--color-jenipapo);
+    background-image: 
+        repeating-radial-gradient(circle at 0 0, transparent 0, var(--color-jenipapo) 15px), 
+        repeating-linear-gradient(var(--color-urucum), var(--color-urucum));
+}
+
+.art-3 { /* Cestaria Palha */
+    background-color: #E6C280;
+    background-image: 
+        linear-gradient(45deg, rgba(139, 90, 43, 0.3) 25%, transparent 25%, transparent 75%, rgba(139, 90, 43, 0.3) 75%, rgba(139, 90, 43, 0.3)), 
+        linear-gradient(45deg, rgba(139, 90, 43, 0.3) 25%, transparent 25%, transparent 75%, rgba(139, 90, 43, 0.3) 75%, rgba(139, 90, 43, 0.3));
+    background-position: 0 0, 10px 10px;
+    background-size: 20px 20px;
+}
+
+.art-4 { /* Plumária */
+    background: linear-gradient(135deg, #FFD700 0%, #FF4500 40%, #006400 80%, #00008B 100%);
+    background-size: 200% 200%;
+    animation: gradientMove 5s ease infinite;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Footer Premium */
+footer {
+    background-color: var(--color-jenipapo);
+    color: var(--text-light);
+    padding: 6rem 5% 2rem;
+    text-align: center;
+    position: relative;
+}
+
+/* Adicionando um detalhe decorativo sutil acima do footer */
+footer::before {
+    content: '';
+    position: absolute;
+    top: -5px; left: 0; width: 100%; height: 10px;
+    background: repeating-linear-gradient(90deg, var(--color-urucum), var(--color-urucum) 20px, var(--color-sun) 20px, var(--color-sun) 40px);
+}
+
+.footer-content {
+    max-width: 600px;
+    margin: 0 auto 4rem;
+}
+
+.footer-content .logo {
+    margin-bottom: 1.5rem;
+    display: inline-block;
+    font-size: 2.2rem;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 2rem;
+    font-size: 0.9rem;
+    color: #888;
+}
+
+/* Sistema de Animação de Entrada (Fade In na Rolagem) */
+@keyframes slideUpFade {
+    from { opacity: 0; transform: translateY(50px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 1s cubic-bezier(0.2, 0.8, 0.2, 1), transform 1s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.fade-in.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Responsividade Aprimorada */
+@media (max-width: 1024px) {
+    .container { gap: 3rem; }
+    .hero h1 { font-size: 4.5rem; }
+}
+
+@media (max-width: 850px) {
+    .container { flex-direction: column; text-align: center; }
+    .arte-section .container { flex-direction: column; }
+    .section-title::after { left: 50%; transform: translateX(-50%); }
+    .styled-list li { text-align: left; }
+    .historia-section .image-content { width: 100%; height: 350px; }
+    .nav-links { display: none; } /* Idealmente aqui entraria um menu Mobile/Hamburger no JS */
+}
+
+@media (max-width: 600px) {
+    .hero h1 { font-size: 3.2rem; }
+    .hero p { font-size: 1.1rem; }
+    .image-grid { grid-template-columns: 1fr; }
+    .section { padding: 5rem 5%; }
+}
